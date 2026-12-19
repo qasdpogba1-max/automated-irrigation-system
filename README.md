@@ -20,3 +20,9 @@ An automated smart-farming solution designed to optimize water usage by monitori
    git clone https://github.com
    ```
 3. Open the source file in `/src`, configure your moisture threshold values, and upload to the microcontroller.
+
+**Screenshots**
+<img width="884" height="594" alt="Screenshot 2026-12-19 131712" src="https://github.com/user-attachments/assets/d1b3bf08-5680-4606-89c4-22c5be480516" />
+<img width="897" height="599" alt="Screenshot 2026-12-19 131755" src="https://github.com/user-attachments/assets/6b7379c0-c6ca-4e2a-9e05-1675a1e26d81" />
+
+
